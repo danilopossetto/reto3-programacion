@@ -1,0 +1,172 @@
+:root {
+  --color-primario: #7ACC2D;
+  --color-secundario: #313337;
+  --color-fondo: #ffffff;
+  --color-gris-claro: #ebebeb;
+  --fuente-principal: 'Open Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;  /* box-sizing: El ancho definido incluye el relleno y el borde, Evita que los elementos se "agranden" y rompan el diseño. tv*/
+  margin: 0; /* Quita los espacios que los navegadores traen por defecto */
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente-principal);
+  color: var(--color-secundario);
+  line-height: 1.4;
+}
+
+/* HEADER */
+.header {
+  background-color: var(--color-primario);
+  padding: 10px 5%; /*logo y los links nunca toquen los bordes laterales.*/
+}
+
+.navbar {
+  display: flex; /*Convierte al nav en un contenedor flexible, Por defecto, pone al logo y a la lista de links uno al lado del otro (en fila).*/
+  justify-content: space-between; /* actua como separador entre el BRAND y los link*/
+  align-items: center; /* hace que queden alinineados a la misma altura*/
+}
+
+.brand_logo {
+  font-weight: bold;
+  font-size: 1.2rem; /* 1rem tamaño fuente user "decimos que el logo sea 20% mas grande q el texto normal*/
+}
+
+.nav_links {
+  display: flex; /* Los pone uno al lado del otro */
+  list-style: none; /* saca los puntos que ponen por defecto la listas*/
+  gap: 20px; /*separa un link del otros*/
+}
+
+.nav_links a {
+  text-decoration: none; /* quita el subrayado azul*/
+  color: var(--color-secundario);
+  font-size: 0.8rem;
+}
+
+/* HERO */
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* ZONA PRODUCTOS CON CURVA */
+.curve_container {
+  background-color: var(--color-gris-claro);
+  margin-top: 50px;
+}
+
+.section_divider {
+  height: 80px;
+  background-image: url('../img/curve.png');
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  background-color: var(--color-fondo); /* El fondo de arriba es blanco */
+}
+
+.products_section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px 5% 80px 5%;
+}
+
+.product_card {
+  background: white;
+  padding: 30px;
+  border-radius: 5px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.product_card img {
+  width: 100%;       /* Ocupa el ancho de su contenedor */
+  max-width: 200px;  /* Pero no dejes que crezca más de 200px (ajusta a tu gusto) */
+  height: auto;      /* Mantiene la proporción para que no se vea estirada */
+  margin-bottom: 20px;
+}
+
+.product_card h3 { margin-bottom: 15px; text-align: left; }
+.product_card p { font-size: 0.9rem; text-align: left; margin-bottom: 20px; }
+
+.btn_primary {
+  background-color: var(--color-primario);
+  border: none;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* CARACTERÍSTICAS */
+.features_section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 100px 5%;
+  text-align: center;
+}
+
+.feature_item { width: 280px; }
+.feature_item img { width: 100px; margin-bottom: 20px; }
+.feature_item h3 { font-size: 1rem; margin-bottom: 10px; }
+.feature_item p { font-size: 0.85rem; }
+
+/* MENCIONES */
+.mentions_section {
+  padding-bottom: 100px;
+  text-align: center;
+}
+
+.mentions_container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.mention_card {
+  width: 280px;
+  background: white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: left;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.mention_card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.mention_content { padding: 20px; }
+.mention_content h4 { margin-bottom: 10px; }
+.mention_content p { font-size: 0.85rem; }
+
+/* FOOTER */
+.main_footer {
+  background-color: var(--color-secundario);
+  color: white;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+}
+
